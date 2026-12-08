@@ -16,12 +16,12 @@ from peft import LoraConfig, get_peft_model
 
 # ---------------- 参数（精简）----------------
 MODEL_NAME = "Qwen/Qwen3-4B"   # 首次运行自动从 HuggingFace 下载
-DATA_DIR   = "train_data"
+DATA_DIR   = str(Path(__file__).resolve().parent / "train_data")  # 脚本同目录下的 train_data/
 MAX_LENGTH = 512
 BATCH_SIZE = 1
 LR         = 2e-4
 EPOCHS     = 3
-SAVE_DIR   = "./output"
+SAVE_DIR   = str(Path(__file__).resolve().parent / "output")  # 脚本同目录下的 output/
 
 
 def load_data(data_dir, tokenizer, max_length):
