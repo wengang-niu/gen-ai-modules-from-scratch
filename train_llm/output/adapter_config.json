@@ -3,8 +3,11 @@
   "alpha_pattern": {},
   "arrow_config": null,
   "astra_config": null,
-  "auto_mapping": null,
-  "base_model_name_or_path": "Qwen/Qwen3-1.7B",
+  "auto_mapping": {
+    "base_model_class": "Qwen3ForCausalLM",
+    "parent_library": "transformers.models.qwen3.modeling_qwen3"
+  },
+  "base_model_name_or_path": "Qwen/Qwen3-4B",
   "bias": "none",
   "corda_config": null,
   "ensure_weight_tying": false,
@@ -34,15 +37,12 @@
   "revision": null,
   "target_modules": [
     "q_proj",
-    "gate_proj",
-    "v_proj",
-    "up_proj",
-    "down_proj",
     "o_proj",
-    "k_proj"
+    "k_proj",
+    "v_proj"
   ],
   "target_parameters": null,
-  "task_type": "CAUSAL_LM",
+  "task_type": null,
   "trainable_token_indices": null,
   "use_bdlora": null,
   "use_dora": false,
